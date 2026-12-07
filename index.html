@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio profissional de Milena Poliana Santos Silva — estudante de Análise e Desenvolvimento de Sistemas.">
+  <title>Poli.code | Milena Poliana</title>
+  <style>
+    :root{--ink:#29232b;--muted:#746b75;--pink:#f7dce8;--pink2:#fff3f7;--red:#bd3f69;--line:#f0dce5;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#fff}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1080px, calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:5}
+    nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .logo{font-weight:850;font-size:1.35rem;letter-spacing:-.06em}.logo span{color:var(--red)}
+    .navlinks{display:flex;gap:24px;color:var(--muted);font-size:.92rem}
+    .navlinks a:hover,.textlink:hover{color:var(--red)}
+    .hero{padding:92px 0 78px;background:radial-gradient(circle at 85% 20%,#fceaf1 0,transparent 34%),linear-gradient(120deg,#fff 45%,#fff8fb)}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;padding:8px 13px;border:1px solid var(--line);border-radius:99px;background:#fff;color:var(--red);font-size:.82rem;font-weight:700}
+    h1{font-size:clamp(2.7rem,7vw,5.2rem);line-height:1.02;letter-spacing:-.065em;margin:22px 0 18px;max-width:780px}
+    h1 em{font-style:normal;color:var(--red)}
+    .lead{font-size:1.13rem;line-height:1.8;color:var(--muted);max-width:690px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 19px;border-radius:12px;font-weight:750;font-size:.94rem;border:1px solid var(--red);background:var(--red);color:#fff;transition:.2s}
+    .btn:hover{transform:translateY(-2px);box-shadow:0 9px 22px #bd3f6928}
+    .btn.secondary{background:#fff;color:var(--red);border-color:var(--line)}
+    section{padding:76px 0}
+    .section-kicker{color:var(--red);font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:.75rem}
+    h2{font-size:clamp(1.8rem,4vw,2.6rem);letter-spacing:-.045em;margin:10px 0 14px}
+    .intro{color:var(--muted);line-height:1.75;max-width:700px}
+    .about-grid,.project-grid,.skill-grid,.experience-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:30px}
+    .panel,.project,.skill,.timeline{border:1px solid var(--line);border-radius:18px;padding:24px;background:#fff}
+    .panel{background:var(--pink2)}
+    .panel h3,.project h3,.timeline h3{margin:0 0 10px;font-size:1.08rem}
+    .panel p,.project p,.timeline p{color:var(--muted);line-height:1.7;margin:0}
+    .chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}
+    .chip{font-size:.84rem;background:var(--pink2);border:1px solid var(--line);padding:8px 12px;border-radius:99px;color:#74465a}
+    .project{display:flex;flex-direction:column;min-height:210px}
+    .project .tag{color:var(--red);font-size:.76rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;margin-bottom:13px}
+    .project p{flex:1}
+    .project small{display:block;color:var(--muted);margin-top:17px}
+    .timeline{margin-top:16px}
+    .timeline .meta{font-size:.85rem;color:var(--red);font-weight:750;margin-bottom:8px}
+    .certs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:25px}
+    .cert{padding:16px 18px;border-radius:14px;background:var(--pink2);border:1px solid var(--line);font-weight:650}
+    .contact{background:var(--pink2);border-top:1px solid var(--line)}
+    .contact-card{margin-top:25px;padding:28px;border-radius:20px;background:#fff;border:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .contact-card p{margin:5px 0 0;color:var(--muted)}
+    footer{padding:25px 0;color:var(--muted);font-size:.85rem}
+    .smallnote{font-size:.8rem;color:var(--muted);margin-top:14px}
+    @media(max-width:700px){.navlinks{gap:12px;font-size:.8rem}.navlinks a:nth-child(2){display:none}.hero{padding:65px 0 58px}section{padding:58px 0}.about-grid,.project-grid,.skill-grid,.experience-grid,.certs{grid-template-columns:1fr}.contact-card{align-items:flex-start}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap"><nav>
+    <a class="logo" href="#inicio">Poli<span>.</span>code</a>
+    <div class="navlinks"><a href="#sobre">Sobre</a><a href="#conhecimentos">Conhecimentos</a><a href="#projetos">Projetos</a><a href="#contato">Contato</a></div>
+  </nav></div>
+</header>
+<main>
+  <section class="hero" id="inicio">
+    <div class="wrap">
+      <span class="eyebrow">● Disponível para oportunidades de estágio</span>
+      <h1>Oi, eu sou a<br><em>Milena Poliana.</em></h1>
+      <p class="lead">Estudante de Análise e Desenvolvimento de Sistemas, interessada em tecnologia, desenvolvimento de software e soluções que facilitem o dia a dia das pessoas. Estou construindo minha experiência e buscando uma oportunidade para aprender, contribuir e evoluir na área de TI.</p>
+      <div class="actions">
+        <a class="btn" href="#projetos">Conheça meus projetos</a>
+        <a class="btn secondary" href="#contato">Entrar em contato</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre">
+    <div class="wrap">
+      <div class="section-kicker">Um pouco sobre mim</div>
+      <h2>Tecnologia com curiosidade e vontade de aprender.</h2>
+      <p class="intro">Sou estudante de Análise e Desenvolvimento de Sistemas e venho desenvolvendo meus conhecimentos em programação, lógica e ferramentas digitais. Minha experiência profissional também me proporcionou contato com rotinas administrativas, organização de informações, atendimento e trabalho em equipe — competências que levo para minha formação em tecnologia.</p>
+      <div class="about-grid">
+        <article class="panel"><h3>Formação</h3><p><strong>Análise e Desenvolvimento de Sistemas</strong><br>UNIASSELVI · Em andamento</p></article>
+        <article class="panel"><h3>Objetivo profissional</h3><p>Conquistar uma oportunidade de estágio ou posição de entrada em TI, com interesse em desenvolvimento, suporte e áreas relacionadas.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="conhecimentos" style="background:#fff9fb">
+    <div class="wrap">
+      <div class="section-kicker">Conhecimentos</div>
+      <h2>O que venho estudando</h2>
+      <p class="intro">Conhecimentos em desenvolvimento, fundamentos de tecnologia e ferramentas que utilizo nos estudos e projetos.</p>
+      <div class="chips">
+        <span class="chip">Lógica de programação</span><span class="chip">Python · básico</span>
+        <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript · em estudo</span>
+        <span class="chip">Git e GitHub</span><span class="chip">Power BI</span>
+        <span class="chip">Redes de computadores</span><span class="chip">Hardware</span>
+        <span class="chip">Excel e planilhas</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="projetos">
+    <div class="wrap">
+      <div class="section-kicker">Prática</div>
+      <h2>Projetos e estudos</h2>
+      <p class="intro">Alguns trabalhos e ideias que fazem parte da minha jornada de aprendizagem. Esta seção pode ser atualizada conforme novos projetos forem publicados.</p>
+      <div class="project-grid">
+        <article class="project"><div class="tag">Aplicação web · projeto pessoal</div><h3>Foto Agenda</h3><p>Aplicação para organizar compromissos de fotografia, com informações de eventos, datas, horários e acompanhamento de pagamentos.</p><small>Foco: organização de dados e experiência de uso.</small></article>
+        <article class="project"><div class="tag">Estudo de sistema</div><h3>Painel de controle financeiro</h3><p>Conceito de painel para acompanhar contas, status de pagamentos e informações administrativas de forma centralizada.</p><small>Foco: lógica de negócio, organização e visualização de informações.</small></article>
+      </div>
+      <p class="smallnote">Dica: quando tiver links públicos dos projetos no GitHub ou versões demonstráveis, adicione-os aqui para que recrutadores possam acessar.</p>
+    </div>
+  </section>
+
+  <section id="experiencia" style="background:#fff9fb">
+    <div class="wrap">
+      <div class="section-kicker">Trajetória profissional</div>
+      <h2>Experiências que agregam</h2>
+      <div class="experience-grid">
+        <article class="timeline"><div class="meta">Experiência prática</div><h3>Secretaria Municipal da Saúde</h3><p>Vivência em rotinas administrativas e financeiras, organização e conferência de documentos, acompanhamento de contas e utilização de planilhas.</p></article>
+        <article class="timeline"><div class="meta">Experiência profissional</div><h3>Área de logística</h3><p>Experiência em atividades operacionais e processos de logística, desenvolvendo organização, responsabilidade, atenção aos detalhes e colaboração em equipe.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="certificados">
+    <div class="wrap">
+      <div class="section-kicker">Formação complementar</div>
+      <h2>Cursos e certificados</h2>
+      <div class="certs">
+        <div class="cert">Git e GitHub</div>
+        <div class="cert">Power BI · Fundação Bradesco</div>
+        <div class="cert">Assistente de Logística · Rede e-Tec</div>
+        <div class="cert">Operadora de Caixa · Caped</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contato">
+    <div class="wrap">
+      <div class="section-kicker">Vamos conversar?</div>
+      <h2>Estou aberta a novas oportunidades.</h2>
+      <p class="intro">Se você procura uma pessoa dedicada, curiosa e disposta a aprender, será um prazer conversar.</p>
+      <div class="contact-card">
+        <div><strong>Milena Poliana Santos Silva</strong><p>Estudante de Análise e Desenvolvimento de Sistemas</p></div>
+        <div class="actions" style="margin:0">
+          <a class="btn" href="https://github.com/mpolianah-beep" target="_blank" rel="noopener">Meu GitHub</a>
+          <a class="btn secondary" href="mailto:SEU-EMAIL-AQUI">Enviar e-mail</a>
+        </div>
+      </div>
+      <p class="smallnote">Antes de publicar, substitua SEU-EMAIL-AQUI pelo seu endereço de e-mail e acrescente seu LinkedIn, se tiver.</p>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© 2026 Milena Poliana · Poli.code</div></footer>
+</body>
+</html>
