@@ -2,12 +2,13 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Portfólio de Milena Poliana Santos Silva, estudante de Análise e Desenvolvimento de Sistemas. Projetos desenvolvidos com apoio de inteligência artificial.">
+<meta name="description" content="Portfólio de Milena Poliana Santos Silva, estudante de Análise e Desenvolvimento de Sistemas. Oito projetos concluídos, desenvolvidos com auxílio de ferramentas de inteligência artificial.">
 <title>Poli.code | Milena Poliana</title>
 <style>
 :root{--ink:#29232b;--muted:#716873;--pink:#f8e2eb;--pale:#fff6f9;--red:#b83d68;--line:#eedde5;--white:#fff}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:#fff}
 a{color:inherit;text-decoration:none}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}
+a:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:6px}
 header{position:sticky;top:0;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:5}
 nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:16px}.logo{font-size:1.35rem;font-weight:850;letter-spacing:-.06em}.logo span{color:var(--red)}
 .navlinks{display:flex;gap:21px;font-size:.9rem;color:var(--muted)}.navlinks a:hover{color:var(--red)}
@@ -19,10 +20,12 @@ h1{font-size:clamp(2.8rem,7vw,5.1rem);line-height:1.02;letter-spacing:-.065em;ma
 section{padding:72px 0}.tint{background:#fff9fb}.kicker{font-size:.75rem;text-transform:uppercase;letter-spacing:.13em;color:var(--red);font-weight:850}
 h2{font-size:clamp(1.8rem,4vw,2.55rem);letter-spacing:-.045em;margin:10px 0 13px}.intro{max-width:780px;color:var(--muted);line-height:1.75}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
-.card{border:1px solid var(--line);border-radius:18px;padding:23px;background:#fff;display:flex;flex-direction:column;gap:10px}
-.card h3{margin:0;font-size:1.1rem}.card p{margin:0;color:var(--muted);line-height:1.65;font-size:.94rem}
+.card{border:1px solid var(--line);border-radius:18px;padding:23px;background:#fff;display:flex;flex-direction:column;gap:12px}
+.card h3{margin:0;font-size:1.15rem;letter-spacing:-.02em}.card p{margin:0;color:var(--muted);line-height:1.65;font-size:.94rem}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
 .tag{font-size:.73rem;color:var(--red);font-weight:850;letter-spacing:.09em;text-transform:uppercase}
-.meta{font-size:.82rem;color:#765c69;line-height:1.55;padding-top:5px}
+.done{font-size:.74rem;font-weight:800;color:#2f7a55;background:#eaf7f0;border:1px solid #cdebdc;padding:4px 10px;border-radius:99px;white-space:nowrap}
+.meta{font-size:.86rem;color:#765c69;line-height:1.6;border-top:1px solid var(--line);padding-top:12px;margin-top:auto}.meta div+div{margin-top:6px}.meta strong{color:var(--ink)}
 .chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}.chip{font-size:.84rem;padding:8px 12px;border-radius:99px;background:var(--pale);border:1px solid var(--line);color:#74465a}
 .callout{margin-top:22px;padding:19px 21px;background:var(--pale);border:1px solid var(--line);border-radius:15px;color:#634b57;line-height:1.7}
 .split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:25px}.simple{padding:21px;border-radius:16px;background:var(--pale);border:1px solid var(--line)}.simple h3{margin:0 0 8px}.simple p{margin:0;color:var(--muted);line-height:1.65}
@@ -32,53 +35,85 @@ footer{padding:25px 0;color:var(--muted);font-size:.84rem}
 @media(max-width:700px){.navlinks{gap:11px;font-size:.78rem}.navlinks a:nth-child(2){display:none}.hero{padding:62px 0 55px}section{padding:55px 0}.grid,.split,.certs{grid-template-columns:1fr}}
 </style></head>
 <body>
-<header><div class="wrap"><nav><a class="logo" href="#inicio">Poli<span>.</span>code</a><div class="navlinks"><a href="#sobre">Sobre</a><a href="#projetos">Projetos</a><a href="#conhecimentos">Conhecimentos</a><a href="#contato">Contato</a></div></nav></div></header>
+<header><div class="wrap"><nav><a class="logo" href="#inicio">Poli<span>.</span>code</a><div class="navlinks"><a href="#sobre">Sobre</a><a href="#projetos">Projetos</a><a href="#ia">Uso de IA</a><a href="#conhecimentos">Conhecimentos</a><a href="#contato">Contato</a></div></nav></div></header>
 <main>
 <section class="hero" id="inicio"><div class="wrap">
 <span class="eyebrow">● Em busca de oportunidade de estágio em TI</span>
 <h1>Oi, eu sou a<br><em>Milena Poliana.</em></h1>
-<p class="lead">Estudante de Análise e Desenvolvimento de Sistemas, com interesse em desenvolvimento de software, automação de processos e criação de soluções digitais. Tenho explorado o desenvolvimento de aplicações com apoio de ferramentas de inteligência artificial, utilizando a IA como parceira para estruturar ideias, acelerar a implementação, revisar código e aprender durante o processo.</p>
+<p class="lead">Estudante de Análise e Desenvolvimento de Sistemas, com interesse em desenvolvimento de software, automação de processos e criação de soluções digitais. Desenvolvi oito projetos concluídos, utilizando ferramentas de inteligência artificial como apoio na geração e escrita de código e na implementação das aplicações.</p>
 <div class="actions"><a class="btn" href="#projetos">Ver projetos</a><a class="btn alt" href="#contato">Contato</a></div>
 </div></section>
 
 <section id="sobre"><div class="wrap"><div class="kicker">Sobre mim</div><h2>Aprendizado constante, ideias que viram projetos.</h2>
-<p class="intro">Sou estudante de Análise e Desenvolvimento de Sistemas. Além da formação acadêmica, venho praticando por meio de projetos próprios, explorando interfaces, organização de dados, regras de negócio e ferramentas de desenvolvimento. Minha experiência em rotinas administrativas e logística fortaleceu habilidades como organização, responsabilidade, atenção aos detalhes e trabalho em equipe.</p>
+<p class="intro">Sou estudante de Análise e Desenvolvimento de Sistemas. Além da formação acadêmica, pratico por meio de projetos próprios, explorando interfaces, organização de dados, regras de negócio e ferramentas de desenvolvimento. Minha experiência em rotinas administrativas e logística fortaleceu habilidades como organização, responsabilidade, atenção aos detalhes e trabalho em equipe.</p>
 <div class="split">
 <article class="simple"><h3>Formação</h3><p>Análise e Desenvolvimento de Sistemas — UNIASSELVI · Em andamento.</p></article>
 <article class="simple"><h3>Objetivo</h3><p>Conquistar uma oportunidade de estágio ou posição inicial em tecnologia para aplicar conhecimentos, aprender com a equipe e contribuir com soluções.</p></article>
 </div></div></section>
 
-<section class="tint" id="projetos"><div class="wrap"><div class="kicker">Portfólio de desenvolvimento</div><h2>Projetos e experiências com IA</h2>
-<p class="intro">Projetos pessoais, protótipos e estudos que venho construindo. Utilizo ferramentas de IA como apoio ao planejamento, estruturação de funcionalidades, geração e revisão de código e resolução de problemas. Os projetos abaixo estão identificados conforme seu estágio, para diferenciar aplicações implementadas de ideias e protótipos.</p>
+<section class="tint" id="projetos"><div class="wrap"><div class="kicker">Portfólio de desenvolvimento</div><h2>Projetos concluídos</h2>
+<p class="intro">Oito soluções digitais que desenvolvi, aplicando tecnologia a problemas reais de organização, controle e apresentação de informações.</p>
 <div class="grid">
-<article class="card"><div class="tag">Aplicação implementada · PWA</div><h3>Foto Agenda</h3><p>Aplicação para apoiar a organização do trabalho de fotografia: cadastro de eventos com data e horário, quantidade de fotos, acompanhamento de valores combinados, sinal e saldo, além de histórico de pagamentos. Foi criada como aplicação web instalável (PWA), com acesso pelo ícone no celular.</p><div class="meta"><strong>IA no desenvolvimento:</strong> Claude como apoio à criação e implementação.<br><strong>Foco técnico:</strong> aplicação web, interface responsiva, organização de dados e experiência mobile.</div></article>
-<article class="card"><div class="tag">Protótipo / estudo técnico</div><h3>Tutor de estudos com IA</h3><p>Projeto de tutor inteligente para apoiar estudos, com exploração de recuperação de conteúdo e respostas fundamentadas em materiais de referência, utilizando a abordagem RAG e banco vetorial.</p><div class="meta"><strong>IA no desenvolvimento:</strong> apoio de ferramentas de IA na estruturação e implementação do projeto.<br><strong>Tecnologias exploradas:</strong> RAG e pgvector.</div></article>
-<article class="card"><div class="tag">Sistema / protótipo</div><h3>Painel de controle financeiro</h3><p>Conceito de sistema para centralizar o acompanhamento de contas, pagamentos e informações financeiras, com organização por status e visualização de dados para facilitar o controle das rotinas.</p><div class="meta"><strong>IA no desenvolvimento:</strong> apoio de IA no planejamento das telas, funcionalidades e lógica do sistema.<br><strong>Foco técnico:</strong> regras de negócio, dados e dashboards.</div></article>
-<article class="card"><div class="tag">Sistema / protótipo</div><h3>Dashboard administrativo da Saúde</h3><p>Proposta de painel para apoiar rotinas administrativas e financeiras, incluindo acompanhamento de contas, pagamentos, empenhos e processos, com foco em visibilidade e organização das informações.</p><div class="meta"><strong>IA no desenvolvimento:</strong> apoio de IA na concepção e estruturação da solução.<br><strong>Foco técnico:</strong> gestão de informações e acompanhamento de processos.</div></article>
-<article class="card"><div class="tag">Sistema / protótipo</div><h3>Gestão de salão</h3><p>Projeto de organização visual de salão, com representação de mesas e espaços, identificação de vendedores e acompanhamento da disposição do ambiente. A proposta explora uma visualização prática para apoiar a operação.</p><div class="meta"><strong>IA no desenvolvimento:</strong> apoio de IA na modelagem da interface e das funcionalidades.<br><strong>Tecnologias exploradas:</strong> atualização em tempo real (Realtime).</div></article>
-<article class="card"><div class="tag">Aplicação pessoal</div><h3>Aplicativo de anotações</h3><p>Aplicativo desenvolvido como projeto pessoal para registrar e organizar anotações, explorando uma interface simples e uma estrutura de informações adequada ao uso cotidiano.</p><div class="meta"><strong>IA no desenvolvimento:</strong> apoio de IA na criação e organização da aplicação.</div></article>
-<article class="card"><div class="tag">Projeto de estudo</div><h3>Organizador de estudos</h3><p>Conceito de ferramenta para acompanhar rotina de preparação, incluindo horas estudadas, questões, revisões, simulados, erros e evolução ao longo do tempo.</p><div class="meta"><strong>IA no desenvolvimento:</strong> utilização de IA para planejar funcionalidades e estruturar a solução.<br><strong>Status:</strong> planejamento/proposta.</div></article>
-<article class="card"><div class="tag">Projeto pessoal</div><h3>Portfólio fotográfico</h3><p>Projeto de apresentação de trabalhos fotográficos, pensado para organizar imagens por categorias e facilitar a visualização do trabalho em dispositivos móveis.</p><div class="meta"><strong>IA no desenvolvimento:</strong> apoio de IA no planejamento da estrutura e da apresentação.</div></article>
+
+<article class="card"><div class="top"><span class="tag">Aplicativo PWA</span><span class="done">✓ Concluído</span></div><h3>Foto Agenda</h3>
+<p>Aplicativo para gerenciamento de trabalhos fotográficos. Permite cadastrar eventos com data, horário e quantidade de fotos, registrar valores combinados, sinal, saldo restante e histórico de pagamentos.</p>
+<div class="meta"><div><strong>Tecnologias:</strong> PWA (aplicação web instalável), interface responsiva.</div><div><strong>Finalidade:</strong> organizar eventos e controlar os pagamentos de trabalhos fotográficos.</div></div></article>
+
+<article class="card"><div class="top"><span class="tag">Sistema web</span><span class="done">✓ Concluído</span></div><h3>Painel de Controle Financeiro</h3>
+<p>Sistema para organizar e acompanhar informações financeiras, movimentações, receitas, despesas e registros de controle.</p>
+<div class="meta"><div><strong>Tecnologias:</strong> aplicação web, painel de dados.</div><div><strong>Finalidade:</strong> centralizar e acompanhar a movimentação financeira.</div></div></article>
+
+<article class="card"><div class="top"><span class="tag">Sistema administrativo</span><span class="done">✓ Concluído</span></div><h3>Sistema de Gestão da Secretaria da Saúde</h3>
+<p>Painel administrativo e financeiro para auxiliar na organização de contas, pagamentos, empenhos, documentos, pendências e acompanhamento de processos.</p>
+<div class="meta"><div><strong>Tecnologias:</strong> aplicação web, painel administrativo.</div><div><strong>Finalidade:</strong> dar visibilidade às rotinas administrativas e financeiras e ao andamento dos processos.</div></div></article>
+
+<article class="card"><div class="top"><span class="tag">Sistema em tempo real</span><span class="done">✓ Concluído</span></div><h3>Sistema de Gestão para Salão</h3>
+<p>Sistema de gerenciamento visual do salão, com organização de mesas, identificação dos lados esquerdo e direito, corredores e vendedores, além de atualização em tempo real.</p>
+<div class="meta"><div><strong>Tecnologias:</strong> aplicação web, atualização em tempo real (Realtime).</div><div><strong>Finalidade:</strong> visualizar a disposição do salão e apoiar a organização da operação.</div></div></article>
+
+<article class="card"><div class="top"><span class="tag">Aplicação web</span><span class="done">✓ Concluído</span></div><h3>Aplicativo de Anotações</h3>
+<p>Aplicação para registrar, organizar e consultar anotações, com identificação e organização das informações.</p>
+<div class="meta"><div><strong>Tecnologias:</strong> aplicação web.</div><div><strong>Finalidade:</strong> manter anotações organizadas e fáceis de consultar.</div></div></article>
+
+<article class="card"><div class="top"><span class="tag">Ferramenta de produtividade</span><span class="done">✓ Concluído</span></div><h3>Organizador de Estudos</h3>
+<p>Ferramenta para organizar a rotina de estudos, com checklist de atividades e acompanhamento do progresso.</p>
+<div class="meta"><div><strong>Tecnologias:</strong> aplicação web.</div><div><strong>Finalidade:</strong> planejar a rotina de estudos e acompanhar a evolução.</div></div></article>
+
+<article class="card"><div class="top"><span class="tag">Site responsivo</span><span class="done">✓ Concluído</span></div><h3>Portfólio de Fotografia</h3>
+<p>Site responsivo para apresentar trabalhos fotográficos separados por categorias, facilitando a visualização das imagens e a navegação.</p>
+<div class="meta"><div><strong>Tecnologias:</strong> HTML, CSS, design responsivo.</div><div><strong>Finalidade:</strong> apresentar trabalhos fotográficos de forma organizada, inclusive no celular.</div></div></article>
+
+<article class="card"><div class="top"><span class="tag">Ferramenta visual</span><span class="done">✓ Concluído</span></div><h3>Desafio de Economia</h3>
+<p>Ferramenta visual para registrar valores economizados, acompanhar metas e visualizar o progresso até atingir um objetivo financeiro.</p>
+<div class="meta"><div><strong>Tecnologias:</strong> aplicação web, visualização de progresso.</div><div><strong>Finalidade:</strong> acompanhar metas de economia e o avanço até o objetivo.</div></div></article>
+
+</div></div></section>
+
+<section id="ia"><div class="wrap"><div class="kicker">Transparência</div><h2>Como utilizei inteligência artificial</h2>
+<p class="intro">Os projetos deste portfólio foram desenvolvidos com auxílio de ferramentas de inteligência artificial, como o Claude e outras ferramentas de desenvolvimento assistido.</p>
+<div class="split">
+<article class="simple"><h3>Onde a IA ajudou</h3><p>Na geração e escrita de código e na implementação das aplicações.</p></article>
+<article class="simple"><h3>Ferramentas</h3><p>Claude, Lovable e outras ferramentas de desenvolvimento assistido por IA.</p></article>
 </div>
-<div class="callout"><strong>Transparência sobre o uso de IA:</strong> a inteligência artificial foi utilizada como ferramenta de apoio no processo de desenvolvimento — por exemplo, para transformar requisitos em funcionalidades, estruturar telas, auxiliar na escrita e revisão de código e investigar erros. As decisões, testes, ajustes e validação do resultado fazem parte do meu processo de aprendizagem. Nem todos os projetos estão finalizados ou publicados; os status estão indicados em cada descrição.</div>
+<div class="callout">Meu objetivo é demonstrar experiência prática no desenvolvimento de sistemas, com capacidade de utilizar ferramentas modernas, construir soluções digitais e aplicar tecnologia na resolução de problemas reais.</div>
 </div></section>
 
-<section id="conhecimentos"><div class="wrap"><div class="kicker">Conhecimentos</div><h2>Ferramentas e tecnologias</h2><p class="intro">Conhecimentos em desenvolvimento e fundamentos de tecnologia, em constante evolução por meio da graduação e de projetos práticos.</p>
-<div class="chips"><span class="chip">Python · básico</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript · em estudo</span><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Power BI</span><span class="chip">VisuAlg</span><span class="chip">Lógica de programação</span><span class="chip">Redes de computadores</span><span class="chip">Hardware</span><span class="chip">Banco de dados</span><span class="chip">RAG / pgvector · estudo</span></div>
+<section class="tint" id="conhecimentos"><div class="wrap"><div class="kicker">Conhecimentos</div><h2>Ferramentas e tecnologias</h2><p class="intro">Conhecimentos em desenvolvimento e fundamentos de tecnologia, em constante evolução por meio da graduação e de projetos práticos.</p>
+<div class="chips"><span class="chip">Python · básico</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript · em estudo</span><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Power BI</span><span class="chip">VisuAlg</span><span class="chip">Lógica de programação</span><span class="chip">Redes de computadores</span><span class="chip">Hardware</span><span class="chip">Banco de dados</span></div>
 <h2 style="margin-top:40px">Ferramentas de IA</h2><div class="chips"><span class="chip">Claude</span><span class="chip">Lovable</span><span class="chip">IA generativa como apoio à programação</span></div>
 </div></section>
 
-<section class="tint" id="experiencia"><div class="wrap"><div class="kicker">Experiência profissional</div><h2>Competências que levo para a tecnologia</h2>
+<section id="experiencia"><div class="wrap"><div class="kicker">Experiência profissional</div><h2>Competências que levo para a tecnologia</h2>
 <div class="grid">
 <article class="card"><div class="tag">Experiência prática</div><h3>Secretaria Municipal da Saúde</h3><p>Vivência em rotinas administrativas e financeiras, organização e conferência de documentos, acompanhamento de contas, pagamentos e utilização de planilhas.</p></article>
 <article class="card"><div class="tag">Experiência profissional</div><h3>Área de logística</h3><p>Experiência em atividades operacionais e processos logísticos, desenvolvendo organização, responsabilidade, atenção aos detalhes e colaboração em equipe.</p></article>
 </div></div></section>
 
-<section id="certificados"><div class="wrap"><div class="kicker">Formação complementar</div><h2>Cursos e certificados</h2><div class="certs"><div class="cert">Git e GitHub</div><div class="cert">Power BI · Fundação Bradesco</div><div class="cert">Assistente de Logística · Rede e-Tec</div><div class="cert">Operadora de Caixa · Caped</div></div></div></section>
+<section class="tint" id="certificados"><div class="wrap"><div class="kicker">Formação complementar</div><h2>Cursos e certificados</h2><div class="certs"><div class="cert">Git e GitHub</div><div class="cert">Power BI · Fundação Bradesco</div><div class="cert">Assistente de Logística · Rede e-Tec</div><div class="cert">Operadora de Caixa · Caped</div></div></div></section>
 
 <section class="contact" id="contato"><div class="wrap"><div class="kicker">Contato</div><h2>Vamos conversar?</h2><p class="intro">Estou aberta a oportunidades de estágio e a novos desafios na área de tecnologia.</p>
+<!-- Antes de publicar, substitua SEU-EMAIL-AQUI pelo seu e-mail e, se quiser, adicione o link do LinkedIn. -->
 <div class="contactbox"><div><strong>Milena Poliana Santos Silva</strong><p>Estudante de Análise e Desenvolvimento de Sistemas</p></div><div class="actions" style="margin:0"><a class="btn" href="https://github.com/mpolianah-beep" target="_blank" rel="noopener">GitHub</a><a class="btn alt" href="mailto:SEU-EMAIL-AQUI">Enviar e-mail</a></div></div>
-<p class="meta">Antes de publicar, substitua SEU-EMAIL-AQUI pelo teu e-mail e acrescente teu LinkedIn, se desejar.</p>
 </div></section>
 </main><footer><div class="wrap">© 2026 Milena Poliana · Poli.code</div></footer>
 </body></html>
